@@ -1,6 +1,6 @@
-# PrimeBid – MERN Auction Platform
+# MERN eAuction Platform
 
-PrimeBid is a full-stack online auction application built with the **MERN stack (MongoDB, Express.js, React.js, and Node.js)**. It provides separate workflows for auctioneers, bidders, and administrators. Auctioneers can publish items with scheduled start and end times, bidders can place bids during an active auction, and administrators can manage listings and review platform commission payment proofs.
+eAuction is a full-stack online auction application built with the **MERN stack (MongoDB, Express.js, React.js, and Node.js)**. It provides separate workflows for auctioneers, bidders, and administrators. Auctioneers can publish items with scheduled start and end times, bidders can place bids during an active auction, and administrators can manage listings and review platform commission payment proofs.
 
 The project includes a React-based user interface, a REST API, MongoDB data models, cloud image storage, email notifications, and scheduled backend tasks for auction closing and commission settlement.
 
